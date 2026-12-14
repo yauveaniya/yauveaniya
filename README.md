@@ -2,7 +2,7 @@
  
 **English** · [Русский](#ru)
  
-Python developer from Minsk. I build back ends with Django and FastAPI, and I'm currently putting most of my time and energy into my own app, **OpenGallery**.
+Python developer from Minsk. I build backends with Django and FastAPI, and I'm currently putting most of my time and energy into my own app, **OpenGallery**.
  
 ## 📸 OpenGallery
  
